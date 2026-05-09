@@ -1,0 +1,9 @@
+{
+  "name": "Day Audio Archive",
+  "capability": "External Integration",
+  "trigger": "Audio Bytes",
+  "webhook_url": "https://YOUR_PUBLIC_DOMAIN/webhook",
+  "setup_completed_url": "https://YOUR_PUBLIC_DOMAIN/setup-status",
+  "github_repository_url": "https://github.com/YOUR_USERNAME/omi-audio-webhook",
+  "description": "Stores raw Omi PCM16 audio chunks as .pcm and .wav files with UTC timestamps and optional location metadata."
+}
